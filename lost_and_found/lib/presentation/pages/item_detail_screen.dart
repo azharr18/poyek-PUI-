@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import 'package:flutter_map/flutter_map.dart'; 
 import 'package:latlong2/latlong.dart'; 
 import 'package:shared_preferences/shared_preferences.dart'; 
-import 'chat_screen.dart'; // <--- TAMBAHAN IMPORT UNTUK HALAMAN CHAT
+import 'chat_screen.dart'; 
 
 class ItemDetailScreen extends StatefulWidget {
   final Map<String, dynamic> item;

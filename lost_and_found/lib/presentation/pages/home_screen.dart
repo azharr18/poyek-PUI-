@@ -81,7 +81,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   void dispose() {
     _chatTimer?.cancel(); 
-    _searchController.dispose(); // <-- Jangan lupa dibuang saat layar ditutup
+    _searchController.dispose(); 
     super.dispose();
   }
 

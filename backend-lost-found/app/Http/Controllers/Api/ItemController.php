@@ -36,7 +36,7 @@ class ItemController extends Controller
         // LOGIKA PENYARINGAN (FILTER)
         if (!empty($keyword)) {
             // Jika pengguna mengetik sesuatu di Search Bar:
-            // Cari nama atau deskripsi yang mirip, ABAIKAN batas radius
+            // Cari nama atau deskripsi yang mirip
             $query->where(function($q) use ($keyword) {
                 $q->where('name', 'LIKE', '%' . $keyword . '%')
                   ->orWhere('description', 'LIKE', '%' . $keyword . '%');

@@ -30,18 +30,18 @@ class _MapScreenState extends State<MapScreen> {
   @override
   void initState() {
     super.initState();
-    _loadSavedRadius(); // <-- TAMBAHAN 2: Muat radius yang tersimpan sebelum memuat peta
+    _loadSavedRadius(); 
   }
 
   // Fungsi untuk memuat radius dari memori lokal
   Future<void> _loadSavedRadius() async {
     final prefs = await SharedPreferences.getInstance();
     setState(() {
-      // Baca radius, jika tidak ada, jadikan 5000 (5KM) sebagai default
+     
       _selectedRadius = prefs.getDouble('saved_radius') ?? 5000.0;
     });
     
-    // Panggil inisialisasi peta setelah radius berhasil dimuat
+ 
     _initPeta();
   }
 
